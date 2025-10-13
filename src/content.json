@@ -232,7 +232,7 @@
     },
     "project_items": [
       {
-        "use_git_api": true,
+        "use_git_api": false,
         "api_github_repo_link": "https://api.github.com/repos/KevinTrinh1227/Github-Followers-Bot",
         "project_name": "STMU Yelp",
         "description": "Application that showcases popular locations for college students specifically for St. Mary's students. collaborated with an 7 person team.",
