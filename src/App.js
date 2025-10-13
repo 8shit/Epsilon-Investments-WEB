@@ -1,7 +1,4 @@
 import React from "react";
-import RepoStats from "./components/RepoStats";
-import Navbar from "./components/Navbar";
-import Linkbar from "./components/Linkbar";
 import Intro from "./components/Intro";
 import About from "./components/About";
 import Education from "./components/Education";
